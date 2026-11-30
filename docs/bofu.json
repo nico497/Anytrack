@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Conversion tracking and attribution platforms for performance marketers (server-side tracking, Conversion API feeds to ad platforms)",
   "you": "AnyTrack",
-  "generated": "2026-11-23T18:11:27+00:00",
+  "generated": "2026-11-30T19:19:46+00:00",
   "state_updated": "2026-10-22T03:03:30+00:00",
   "repo": "nico497/Anytrack"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "AnyTrack",
-   "tracked": 1190,
-   "considered": 1050,
+   "tracked": 1192,
+   "considered": 1052,
    "own_pricing": "https://anytrack.io/pricing",
    "hubs": []
   },
@@ -54,8 +54,8 @@
   },
   {
    "name": "RedTrack",
-   "tracked": 361,
-   "considered": 341,
+   "tracked": 362,
+   "considered": 342,
    "own_pricing": "https://www.redtrack.io/pricing/",
    "hubs": [
     "https://www.redtrack.io/customer-stories/"
@@ -88,8 +88,8 @@
   },
   {
    "name": "Northbeam",
-   "tracked": 211,
-   "considered": 211,
+   "tracked": 252,
+   "considered": 252,
    "own_pricing": "https://www.northbeam.io/pricing",
    "hubs": [
     "https://www.northbeam.io/customer-stories"
@@ -1352,6 +1352,84 @@
    "path": "/customer-stories/vessi-meta",
    "type": "case",
    "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/lp-case-study-dr-squatch",
+   "path": "/lp-case-study-dr-squatch",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/lp-case-study-hexclad",
+   "path": "/lp-case-study-hexclad",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/lp-case-study-kitsch",
+   "path": "/lp-case-study-kitsch",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/lp-case-study-olukai",
+   "path": "/lp-case-study-olukai",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/lp-case-study-ridge",
+   "path": "/lp-case-study-ridge",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/lp-case-study-timex",
+   "path": "/lp-case-study-timex",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/compare/northbeam-vs-hyros",
+   "path": "/compare/northbeam-vs-hyros",
+   "type": "vs_you",
+   "targets": [
+    "Hyros"
+   ]
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/compare/northbeam-vs-rockerbox",
+   "path": "/compare/northbeam-vs-rockerbox",
+   "type": "vs_you",
+   "targets": [
+    "Rockerbox"
+   ]
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/compare/northbeam-vs-triple-whale",
+   "path": "/compare/northbeam-vs-triple-whale",
+   "type": "vs_you",
+   "targets": [
+    "Triple Whale"
+   ]
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/compare/northbeam-vs-wicked-reports",
+   "path": "/compare/northbeam-vs-wicked-reports",
+   "type": "vs_you",
+   "targets": [
+    "Wicked Reports"
+   ]
   }
  ]
 }
