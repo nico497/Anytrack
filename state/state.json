@@ -15155,7 +15155,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home": {
    "site": "Hyros",
@@ -15169,7 +15170,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/old-home-2": {
    "site": "Hyros",
@@ -15183,7 +15185,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/old-home-3": {
    "site": "Hyros",
@@ -15197,7 +15200,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/product-tour-old": {
    "site": "Hyros",
@@ -15211,7 +15215,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/affiliate-grow": {
    "site": "Hyros",
@@ -15225,7 +15230,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hero-ex-4": {
    "site": "Hyros",
@@ -15239,7 +15245,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hero-ex-3": {
    "site": "Hyros",
@@ -15253,7 +15260,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hero-ex-2": {
    "site": "Hyros",
@@ -15267,7 +15275,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hero-ex-1": {
    "site": "Hyros",
@@ -15281,7 +15290,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home-copy": {
    "site": "Hyros",
@@ -15295,7 +15305,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/ai-attribution": {
    "site": "Hyros",
@@ -15322,7 +15333,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/saas-old": {
    "site": "Hyros",
@@ -15336,7 +15348,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/saas-mac": {
    "site": "Hyros",
@@ -15350,7 +15363,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/ecommerce-x": {
    "site": "Hyros",
@@ -15364,7 +15378,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/ecommerce-old": {
    "site": "Hyros",
@@ -15378,7 +15393,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/shopify": {
    "site": "Hyros",
@@ -15405,7 +15421,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/info-education-old": {
    "site": "Hyros",
@@ -15419,7 +15436,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/blog": {
    "site": "Hyros",
@@ -15446,7 +15464,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/agency-old": {
    "site": "Hyros",
@@ -15460,7 +15479,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/privacy-policy-old": {
    "site": "Hyros",
@@ -15474,7 +15494,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/privacy-policy": {
    "site": "Hyros",
@@ -15527,7 +15548,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/call-tracking-new-old": {
    "site": "Hyros",
@@ -15541,7 +15563,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/demo-air": {
    "site": "Hyros",
@@ -15659,7 +15682,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/pricing-ai-tracking-x": {
    "site": "Hyros",
@@ -15673,7 +15697,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/book-a-call": {
    "site": "Hyros",
@@ -15726,7 +15751,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/agency-reseller-air": {
    "site": "Hyros",
@@ -15753,7 +15779,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/our-results-old": {
    "site": "Hyros",
@@ -15767,7 +15794,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/client-why": {
    "site": "Hyros",
@@ -15794,7 +15822,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/company": {
    "site": "Hyros",
@@ -15821,7 +15850,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/thank-you-qua": {
    "site": "Hyros",
@@ -15835,7 +15865,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/thank-you-next": {
    "site": "Hyros",
@@ -15849,7 +15880,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/air-thank-you": {
    "site": "Hyros",
@@ -15863,7 +15895,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/demo-preview": {
    "site": "Hyros",
@@ -15877,7 +15910,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/404": {
    "site": "Hyros",
@@ -15904,7 +15938,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/thank-you-agency-2": {
    "site": "Hyros",
@@ -15918,7 +15953,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/agency-opt-in-weekly289057591": {
    "site": "Hyros",
@@ -15932,7 +15968,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/agency-book-old": {
    "site": "Hyros",
@@ -15946,7 +15983,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/certified-agency-application": {
    "site": "Hyros",
@@ -15973,7 +16011,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/ad-tracking-bf": {
    "site": "Hyros",
@@ -15987,7 +16026,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/trash/affiliate-grow-old-archive": {
    "site": "Hyros",
@@ -16001,7 +16041,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/affiliate-old": {
    "site": "Hyros",
@@ -16015,7 +16056,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/for-sales-reps": {
    "site": "Hyros",
@@ -16172,7 +16214,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/air/type": {
    "site": "Hyros",
@@ -16303,7 +16346,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/ecommerce-872": {
    "site": "Hyros",
@@ -16317,7 +16361,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/ad-tracking": {
    "site": "Hyros",
@@ -16344,7 +16389,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/fb-new": {
    "site": "Hyros",
@@ -16358,7 +16404,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/info-education-827": {
    "site": "Hyros",
@@ -16372,7 +16419,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/call-tracking-827": {
    "site": "Hyros",
@@ -16386,7 +16434,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/biz-ex-1": {
    "site": "Hyros",
@@ -16400,7 +16449,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home-fix-1-hero": {
    "site": "Hyros",
@@ -16414,7 +16464,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home-fix-2": {
    "site": "Hyros",
@@ -16428,7 +16479,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home-fix-3": {
    "site": "Hyros",
@@ -16442,7 +16494,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home-fix-4": {
    "site": "Hyros",
@@ -16456,7 +16509,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/home-fix-5": {
    "site": "Hyros",
@@ -16470,7 +16524,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/fb-lander": {
    "site": "Hyros",
@@ -16484,7 +16539,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/brand": {
    "site": "Hyros",
@@ -16511,7 +16567,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/enterprise-3": {
    "site": "Hyros",
@@ -16525,7 +16582,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hyros-vs-triple-whale-old": {
    "site": "Hyros",
@@ -16539,7 +16597,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/integrations": {
    "site": "Hyros",
@@ -16566,7 +16625,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/pricing-ai-tracking-cl1-og": {
    "site": "Hyros",
@@ -16580,7 +16640,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/pricing-ai-tracking-3": {
    "site": "Hyros",
@@ -16594,7 +16655,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/pricing-ai-tracking": {
    "site": "Hyros",
@@ -16621,7 +16683,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/our-results": {
    "site": "Hyros",
@@ -16674,7 +16737,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/agency-book": {
    "site": "Hyros",
@@ -17218,7 +17282,7 @@
    "pub": null,
    "mod": null,
    "fp": "8414e169bd09b317",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -17441,12 +17505,13 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "aedfc5a084a25f9b",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "unknown",
-   "event": "2026-10-08T00:00:00+00:00",
+   "fp": "75728f6ec9975617",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "redtrack.io/terms-of-use": {
    "site": "RedTrack",
@@ -17481,7 +17546,7 @@
    "pub": null,
    "mod": null,
    "fp": "8e018cd9348fd876",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -17755,7 +17820,7 @@
    "pub": null,
    "mod": null,
    "fp": "08feebb592cdb807",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-16T15:48:30+00:00",
    "bulk_pub": false,
@@ -18006,7 +18071,7 @@
    "pub": null,
    "mod": null,
    "fp": "718c334aa82f9ef9",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-10-23T00:00:00+00:00"
   },
@@ -18077,7 +18142,7 @@
    "pub": null,
    "mod": null,
    "fp": "98d2d0cf644d460d",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-11-12T00:00:00+00:00"
   },
@@ -18167,7 +18232,7 @@
    "pub": "2026-09-29T00:00:00+00:00",
    "mod": null,
    "fp": "1aa75ccbda7b45bb",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-10-26T13:04:56+00:00",
    "bulk_pub": false,
@@ -18194,7 +18259,7 @@
    "pub": null,
    "mod": null,
    "fp": "b0c062d7a35356f6",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-10-26T13:04:56+00:00",
    "bulk_pub": false,
@@ -18223,7 +18288,7 @@
    "pub": "2026-09-03T00:00:00+00:00",
    "mod": null,
    "fp": "f3428590cc0d38c6",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-03T00:00:00+00:00"
   },
@@ -18794,7 +18859,7 @@
    "pub": null,
    "mod": null,
    "fp": "1fb8e5a2195c0e78",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -19003,7 +19068,7 @@
    "pub": null,
    "mod": null,
    "fp": "c418236229f0fc9e",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-21T00:00:00+00:00",
    "bulk_pub": false,
@@ -19265,7 +19330,7 @@
    "pub": null,
    "mod": null,
    "fp": "b8eb815b20235a60",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -19421,12 +19486,13 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "02eeb920c4e3651b",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "unknown",
-   "event": "2026-10-08T00:00:00+00:00",
+   "fp": "be2cbbc79a19b148",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "redtrack.io/solutions/attribution": {
    "site": "RedTrack",
@@ -19566,12 +19632,13 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "d03f46184254a6de",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "unknown",
-   "event": "2026-10-08T00:00:00+00:00",
+   "fp": "bd91f0bdc03837c6",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "redtrack.io/solutions/scaling-roas": {
    "site": "RedTrack",
@@ -19633,7 +19700,7 @@
    "pub": null,
    "mod": null,
    "fp": "1149ce261cc0a84b",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-23T00:00:00+00:00",
    "bulk_pub": false,
@@ -19713,7 +19780,7 @@
    "pub": null,
    "mod": null,
    "fp": "0885be32543109e2",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -19753,7 +19820,7 @@
    "pub": null,
    "mod": null,
    "fp": "2f466206b27babc1",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -20197,7 +20264,7 @@
    "url": "https://www.redtrack.io/blog/",
    "title": "RedTrack Blog | Marketing, Affiliate, Attribution",
    "date": "2026-10-06T08:20:10+00:00",
-   "lastmod": "2026-11-30T16:05:23+00:00",
+   "lastmod": "2026-12-01T11:46:34+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": {
     "is_content": true,
@@ -20211,10 +20278,10 @@
    "prog": null,
    "pub": "2026-09-08T09:25:17+00:00",
    "mod": null,
-   "fp": "5c53439ba1635dc0",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "fp": "3d3ed23abb9a66f3",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:14:23+00:00",
+   "event": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -20399,11 +20466,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:20+00:00",
    "mod": null,
-   "fp": "b7292fd5c9caddbf",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:20+00:00",
-   "bulk_type": "launch"
+   "fp": "7fa4a2b94395ad7a",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/twitch-advertising": {
    "site": "RedTrack",
@@ -20480,11 +20548,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:16+00:00",
    "mod": null,
-   "fp": "d146f7a9212efbf2",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:16+00:00",
-   "bulk_type": "launch"
+   "fp": "b0aeb8732f46eaf5",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/roas-vs-roi": {
    "site": "RedTrack",
@@ -20507,11 +20576,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:24+00:00",
    "mod": null,
-   "fp": "ad2f22b5d5772b81",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:24+00:00",
-   "bulk_type": "launch"
+   "fp": "866c608d59165cf2",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-does-cookieless-tracking-work": {
    "site": "RedTrack",
@@ -20534,11 +20604,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:21+00:00",
    "mod": null,
-   "fp": "e4507dbad4bfdf36",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:21+00:00",
-   "bulk_type": "launch"
+   "fp": "df5b943405b1c620",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/best-practices-for-ecommerce-sites": {
    "site": "RedTrack",
@@ -20561,11 +20632,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:17+00:00",
    "mod": null,
-   "fp": "0d6bec7d84835fd4",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:17+00:00",
-   "bulk_type": "launch"
+   "fp": "9c3c5ba572a20862",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/essential-advertising-kpis": {
    "site": "RedTrack",
@@ -20721,11 +20793,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:38+00:00",
    "mod": null,
-   "fp": "d1b11e1af7bdc5e4",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:38+00:00",
-   "bulk_type": "launch"
+   "fp": "7020d570786caefd",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/ecommerce-conversion-rate-optimization-guide": {
    "site": "RedTrack",
@@ -20748,11 +20821,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:18+00:00",
    "mod": null,
-   "fp": "96a58d83456338ed",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:18+00:00",
-   "bulk_type": "launch"
+   "fp": "69534021ade84e2e",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-to-reduce-google-ads-cost-per-click": {
    "site": "RedTrack",
@@ -20775,11 +20849,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:27+00:00",
    "mod": null,
-   "fp": "3c5b6c5850579752",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:27+00:00",
-   "bulk_type": "launch"
+   "fp": "8a57a1e83040f749",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-to-improve-ctr": {
    "site": "RedTrack",
@@ -20854,11 +20929,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:38+00:00",
    "mod": null,
-   "fp": "e2638786dc6b692f",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:38+00:00",
-   "bulk_type": "launch"
+   "fp": "625ced4c7842032b",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/ecommerce-attribution-models": {
    "site": "RedTrack",
@@ -20881,11 +20957,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:25+00:00",
    "mod": null,
-   "fp": "5f91f127b41af60c",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:25+00:00",
-   "bulk_type": "launch"
+   "fp": "ea1e731864ec52ed",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-to-choose-attribution-model": {
    "site": "RedTrack",
@@ -21003,11 +21080,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:24+00:00",
    "mod": null,
-   "fp": "6c8b61eca7f7114b",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:24+00:00",
-   "bulk_type": "launch"
+   "fp": "0cd707f77eae6f87",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-to-advertise-on-reddit": {
    "site": "RedTrack",
@@ -21097,11 +21175,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:23+00:00",
    "mod": null,
-   "fp": "fdffed2d43b98321",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:23+00:00",
-   "bulk_type": "launch"
+   "fp": "8cd787307fc81863",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-to-collect-first-party-data": {
    "site": "RedTrack",
@@ -21398,11 +21477,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:37+00:00",
    "mod": null,
-   "fp": "3d2aa0a33096ce51",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:37+00:00",
-   "bulk_type": "launch"
+   "fp": "b0cd824aacf24b68",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/tracking-pixel-vs-cookie": {
    "site": "RedTrack",
@@ -21672,11 +21752,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:37+00:00",
    "mod": null,
-   "fp": "9cdabb6471907d2b",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:37+00:00",
-   "bulk_type": "launch"
+   "fp": "11d473901f8a3bd2",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/best-binom-alternatives": {
    "site": "RedTrack",
@@ -22090,11 +22171,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:19+00:00",
    "mod": null,
-   "fp": "687ebded01e2a096",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:19+00:00",
-   "bulk_type": "launch"
+   "fp": "38591c52c35b9c19",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/best-advertising-platforms": {
    "site": "RedTrack",
@@ -22117,11 +22199,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:18+00:00",
    "mod": null,
-   "fp": "4d2d8c3ce1d2ecc9",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:18+00:00",
-   "bulk_type": "launch"
+   "fp": "42e0210d11d2ac54",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/ecommerce-marketing-strategies": {
    "site": "RedTrack",
@@ -22450,11 +22533,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:32+00:00",
    "mod": null,
-   "fp": "787d6169cd7c6ac1",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:32+00:00",
-   "bulk_type": "launch"
+   "fp": "d7e82cbf1ce641ce",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/use-case-how-do-i-know-when-to-scale-or-pause-campaigns-automatically": {
    "site": "RedTrack",
@@ -22477,11 +22561,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:32+00:00",
    "mod": null,
-   "fp": "f45e5d7fc0fce9bd",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:32+00:00",
-   "bulk_type": "launch"
+   "fp": "152c9b04b1797721",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/how-to-optimize-google-ads": {
    "site": "RedTrack",
@@ -22517,11 +22602,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:31+00:00",
    "mod": null,
-   "fp": "dbc3c23d04dacc77",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:31+00:00",
-   "bulk_type": "launch"
+   "fp": "b3cff6c2b25ed474",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/use-case-how-do-i-use-meta-opportunity-score-in-redtrack": {
    "site": "RedTrack",
@@ -22650,11 +22736,12 @@
    "bulk_mod": false,
    "pub": "2026-10-29T14:37:30+00:00",
    "mod": null,
-   "fp": "6cb58f9b2a8b60bb",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
-   "kind": "bulk",
-   "event": "2026-10-29T14:37:30+00:00",
-   "bulk_type": "launch"
+   "fp": "f09b62462c11b77e",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "launch",
+   "fp_verified": true
   },
   "redtrack.io/blog/use-case-how-to-track-delayed-conversions": {
    "site": "RedTrack",
@@ -22850,10 +22937,10 @@
    "bulk_mod": false,
    "pub": "2026-07-10T08:31:58+00:00",
    "mod": "2026-09-08T09:25:17+00:00",
-   "fp": "51cacd29eaae1de5",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "fp": "38be82f9c2f94c75",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
-   "event": "2026-11-09T16:21:28+00:00",
+   "event": "2026-12-07T19:33:55+00:00",
    "fp_verified": true
   },
   "redtrack.io/blog/best-ai-agents-for-ecommerce": {
@@ -22875,10 +22962,10 @@
    "prog": null,
    "pub": "2026-01-23T08:06:47+00:00",
    "mod": "2026-10-06T08:20:10+00:00",
-   "fp": "057cdf7ac62e10dd",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "fp": "10ee6dffad4c1200",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
-   "event": "2026-11-09T16:21:28+00:00",
+   "event": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -23369,14 +23456,20 @@
    "site": "Voluum",
    "url": "https://voluum.com/end-user-privacy-policy/",
    "title": "End user privacy policy",
-   "date": "2022-10-20T12:20:39+00:00",
-   "lastmod": "2022-10-20T12:20:39+00:00",
+   "date": "2026-12-07T09:25:45+00:00",
+   "lastmod": "2026-12-07T09:25:45+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": "2026-12-07T09:25:45+00:00",
+   "fp": "ba145a17ee4a00b9",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "unknown",
+   "event": "2026-12-07T09:25:45+00:00"
   },
   "voluum.com/lead-distribution": {
    "site": "Voluum",
@@ -23643,27 +23736,39 @@
    "site": "Voluum",
    "url": "https://voluum.com/security/",
    "title": "Security",
-   "date": "2024-06-12T12:45:07+00:00",
-   "lastmod": "2024-06-12T12:45:07+00:00",
+   "date": "2026-12-07T09:32:41+00:00",
+   "lastmod": "2026-12-07T09:32:41+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": "2026-12-07T09:32:41+00:00",
+   "fp": "37e72ff15fd082e7",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "unknown",
+   "event": "2026-12-07T09:32:41+00:00"
   },
   "voluum.com/privacy-policy": {
    "site": "Voluum",
    "url": "https://voluum.com/privacy-policy/",
    "title": "Privacy policy",
-   "date": "2024-06-20T13:31:03+00:00",
-   "lastmod": "2024-06-20T13:31:03+00:00",
+   "date": "2026-12-07T09:29:43+00:00",
+   "lastmod": "2026-12-07T09:29:43+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2020-01-01T00:00:00+00:00",
+   "mod": "2026-12-07T09:29:43+00:00",
+   "fp": "732c01dee5c91f95",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T09:29:43+00:00"
   },
   "voluum.com/master-native-ads": {
    "site": "Voluum",
@@ -23695,14 +23800,20 @@
    "site": "Voluum",
    "url": "https://voluum.com/cookies-policy/",
    "title": "Cookies policy",
-   "date": "2025-02-03T12:18:46+00:00",
-   "lastmod": "2025-02-03T12:18:46+00:00",
+   "date": "2026-12-07T09:30:44+00:00",
+   "lastmod": "2026-12-07T09:30:44+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": "2026-12-07T09:30:44+00:00",
+   "fp": "38416534f0290bf2",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "unknown",
+   "event": "2026-12-07T09:30:44+00:00"
   },
   "voluum.com/tutorials": {
    "site": "Voluum",
@@ -23852,7 +23963,7 @@
    "url": "https://voluum.com/terms-and-conditions/",
    "title": "Voluum Terms and Conditions",
    "date": "2026-08-31T07:10:46+00:00",
-   "lastmod": "2026-08-31T07:10:46+00:00",
+   "lastmod": "2026-12-07T09:32:20+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": {
     "is_content": false,
@@ -23867,7 +23978,7 @@
    "pub": null,
    "mod": "2026-08-31T07:10:46+00:00",
    "fp": "c1152ad7be639460",
-   "dates_checked": "2026-10-22T03:03:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-08-31T07:10:46+00:00",
    "bulk_pub": false,
@@ -23919,7 +24030,7 @@
    "pub": null,
    "mod": null,
    "fp": "3a660da98f7bee0b",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
@@ -24662,7 +24773,7 @@
    "pub": null,
    "mod": "2026-10-19T09:20:08+00:00",
    "fp": "10e05f2bcbb1b548",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-10-19T09:20:08+00:00",
    "bulk_pub": false,
@@ -25442,7 +25553,7 @@
    "pub": null,
    "mod": "2026-10-01T12:09:13+00:00",
    "fp": "2cef36c96f265c78",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-02T15:55:01+00:00",
    "bulk_pub": false,
@@ -25769,7 +25880,7 @@
    "mod": null,
    "fp": "92ac97511aca8cad",
    "dates_checked": "2026-10-22T03:03:30+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "event": "2026-10-19T00:00:00+00:00",
    "bulk_pub": false,
    "bulk_mod": false
@@ -27237,7 +27348,7 @@
    "pub": null,
    "mod": "2026-09-18T09:28:01+00:00",
    "fp": "5ac978e3a79209e1",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-18T09:28:01+00:00",
    "bulk_pub": false,
@@ -27289,7 +27400,7 @@
    "pub": null,
    "mod": "2026-09-18T09:42:27+00:00",
    "fp": "a018281a36f607f3",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-18T09:42:27+00:00",
    "bulk_pub": false,
@@ -27822,7 +27933,7 @@
    "pub": null,
    "mod": null,
    "fp": "f68236d4727ade48",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-09T16:21:28+00:00",
    "bulk_pub": false,
@@ -30551,7 +30662,7 @@
    "pub": "2023-02-02T16:35:55+00:00",
    "mod": "2026-10-13T00:00:00+00:00",
    "fp": "e735c7f927859b4e",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-10-13T00:00:00+00:00",
    "bulk_pub": false,
@@ -31034,7 +31145,7 @@
    "pub": "2025-08-07T05:18:36+00:00",
    "mod": "2026-07-31T00:00:00+00:00",
    "fp": "e1bf05228df0ed12",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-07-31T00:00:00+00:00",
    "bulk_pub": false,
@@ -31073,7 +31184,7 @@
    "pub": "2024-10-18T19:56:54+00:00",
    "mod": "2026-08-03T00:00:00+00:00",
    "fp": "ee112cd7a59a391a",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-08-03T00:00:00+00:00",
    "bulk_pub": false,
@@ -33936,7 +34047,7 @@
    "pub": "2026-09-01T14:22:31+00:00",
    "mod": "2026-09-01T14:22:31+00:00",
    "fp": "a221fdaea84c2df0",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-01T14:22:31+00:00",
    "bulk_pub": false,
@@ -34728,12 +34839,13 @@
    "prog": null,
    "pub": "2026-09-02T13:06:24+00:00",
    "mod": "2026-09-03T00:00:00+00:00",
-   "fp": "a489ca8ca410946d",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
-   "kind": "unknown",
-   "event": "2026-09-02T13:06:24+00:00",
+   "fp": "cdf9ab982e130d68",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "triplewhale.com/blog/meet-kelly-vaughn-an-ecommerce-entrepreneur-with-an-incredible-journey": {
    "site": "Triple Whale",
@@ -35529,7 +35641,7 @@
    "pub": "2026-09-24T16:52:57+00:00",
    "mod": "2026-09-24T16:52:57+00:00",
    "fp": "b4e1c2beaaf327ae",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-09-24T16:52:57+00:00",
    "bulk_pub": false,
@@ -36563,7 +36675,7 @@
    "pub": "2026-09-03T18:41:21+00:00",
    "mod": "2026-09-03T18:41:21+00:00",
    "fp": "afef8f08d5d1c1f1",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
    "event": "2026-11-16T15:48:30+00:00",
    "bulk_pub": false,
@@ -36805,10 +36917,11 @@
    "bulk_mod": false,
    "pub": "2026-03-24T15:06:10+00:00",
    "mod": "2026-08-20T00:00:00+00:00",
-   "fp": "bc62b8c80c0341b1",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "fp": "7186624a942f00eb",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "updated",
-   "event": "2026-08-20T00:00:00+00:00"
+   "event": "2026-12-07T19:33:55+00:00",
+   "fp_verified": true
   },
   "triplewhale.com/blog/tiktok-bfcm-2025": {
    "site": "Triple Whale",
@@ -41502,9 +41615,9 @@
   "northbeam.io/agency-partnerships": {
    "site": "Northbeam",
    "url": "https://www.northbeam.io/agency-partnerships",
-   "title": "Agency partnerships",
+   "title": "Agency Partner Program | Northbeam",
    "date": "2026-11-30T18:42:45+00:00",
-   "lastmod": "2026-11-30T18:42:45+00:00",
+   "lastmod": "2026-11-30T21:43:06+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
@@ -41513,8 +41626,8 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "99941a000a6f75bc",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "fp": "a6ac318ca953ccdf",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-11-30T18:42:45+00:00"
   },
@@ -41682,7 +41795,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/mobile-app": {
    "site": "Northbeam",
@@ -41715,7 +41829,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/archive/chat-with-mallory": {
    "site": "Northbeam",
@@ -41729,7 +41844,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/archive/chat-with-sarah": {
    "site": "Northbeam",
@@ -41743,7 +41859,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/chat-with-peter": {
    "site": "Northbeam",
@@ -41757,7 +41874,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/archive/terms-and-conditions-sep-20-2023-update": {
    "site": "Northbeam",
@@ -41771,7 +41889,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/archive/chat-with-luca": {
    "site": "Northbeam",
@@ -41785,7 +41904,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/chat-with-ben": {
    "site": "Northbeam",
@@ -41799,7 +41919,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/mmm-demo": {
    "site": "Northbeam",
@@ -41839,7 +41960,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/features/apex": {
    "site": "Northbeam",
@@ -41917,7 +42039,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/request-northbeam-apex": {
    "site": "Northbeam",
@@ -41944,7 +42067,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/archive/terms-and-conditions-feb-23-2024-update": {
    "site": "Northbeam",
@@ -41958,7 +42082,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/bfcm-strategy-session": {
    "site": "Northbeam",
@@ -42058,7 +42183,7 @@
    "pub": null,
    "mod": null,
    "fp": "e60d3cc0c09197c7",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-10-15T21:35:22+00:00",
    "bulk_pub": false,
@@ -42415,7 +42540,7 @@
    "url": "https://www.northbeam.io/ad-credits",
    "title": "Ad credits",
    "date": "2026-11-23T22:29:52+00:00",
-   "lastmod": "2026-11-23T22:29:52+00:00",
+   "lastmod": "2026-12-03T17:17:48+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
@@ -42424,10 +42549,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "a3fcd6e95ab89606",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
-   "kind": "unknown",
-   "event": "2026-11-23T22:29:52+00:00"
+   "fp": "3817ce15a8f5e5fc",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "fp_verified": true
   },
   "northbeam.io/partners": {
    "site": "Northbeam",
@@ -42479,7 +42605,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/get-ad-credits": {
    "site": "Northbeam",
@@ -42512,7 +42639,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/staging/webinar-template-opt-2": {
    "site": "Northbeam",
@@ -42526,7 +42654,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/staging/webinar-template-opt-3": {
    "site": "Northbeam",
@@ -42540,7 +42669,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/northbeam-conference": {
    "site": "Northbeam",
@@ -42580,7 +42710,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/links": {
    "site": "Northbeam",
@@ -42608,7 +42739,8 @@
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/chat-with/peter": {
    "site": "Northbeam",
@@ -42622,7 +42754,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/chat-with/ben": {
    "site": "Northbeam",
@@ -42649,7 +42782,8 @@
    "event": "2026-08-31T20:21:31+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/chat-with/connor": {
    "site": "Northbeam",
@@ -42663,7 +42797,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/chat-with/zach": {
    "site": "Northbeam",
@@ -42677,7 +42812,8 @@
    "prog": null,
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/bryan": {
    "site": "Northbeam",
@@ -42705,7 +42841,8 @@
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/archive/subprocessors-jun-21-2024-update": {
    "site": "Northbeam",
@@ -42725,7 +42862,8 @@
    "dates_checked": "2026-11-23T18:10:26+00:00",
    "kind": "unknown",
    "event": "2024-06-21T00:00:00+00:00",
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/product-news/announcing-metrics-explorer-correlation-analysis-in-northbeam": {
    "site": "Northbeam",
@@ -44825,7 +44963,7 @@
    "url": "https://www.northbeam.io/blog/what-makes-northbeam-data-different",
    "title": "What makes northbeam data different",
    "date": "2026-11-23T20:15:13+00:00",
-   "lastmod": "2026-11-23T20:15:13+00:00",
+   "lastmod": "2026-12-03T15:15:21+00:00",
    "first_seen": "2026-10-22T03:03:30+00:00",
    "cls": null,
    "baseline": true,
@@ -44834,11 +44972,12 @@
    "bulk_mod": true,
    "pub": "2024-02-14T00:00:00+00:00",
    "mod": "2026-11-23T19:32:43+00:00",
-   "fp": "f73371b12fd09919",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
-   "kind": "bulk",
-   "event": "2026-11-23T19:32:43+00:00",
-   "bulk_type": "edit"
+   "fp": "e6d313e2c0eab984",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
+   "bulk_type": "edit",
+   "fp_verified": true
   },
   "northbeam.io/blog/what-to-expect-when-switching-to-northbeam": {
    "site": "Northbeam",
@@ -45072,7 +45211,7 @@
    "pub": null,
    "mod": null,
    "fp": "e33b05e59ea09b8b",
-   "dates_checked": "2026-11-16T15:48:30+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "kind": "unknown",
    "event": "2026-10-15T22:45:24+00:00",
    "bulk_pub": false,
@@ -45316,7 +45455,7 @@
    "pub": "2026-11-02T00:20:00+00:00",
    "mod": "2026-11-02T00:20:00+00:00",
    "fp": "c143c69f9d806c1d",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -45364,15 +45503,16 @@
     "why": "Educates performance marketers on offline conversion tracking, demonstrating AnyTrack's expertise and no-code solution advantage."
    },
    "baseline": false,
-   "kind": "new",
-   "event": "2026-11-02T15:55:01+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
    "prog": null,
    "pub": "2026-10-27T12:10:00+00:00",
    "mod": "2026-10-27T12:10:00+00:00",
-   "fp": "8b1a658ecc057a09",
-   "dates_checked": "2026-11-02T15:55:01+00:00",
+   "fp": "3337f5f23ae3a8e1",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "anytrack.io/playbooks/scale-affiliate-offers-on-chatgpt-ads-and-google-ads": {
    "site": "AnyTrack",
@@ -45396,7 +45536,7 @@
    "pub": "2026-10-30T00:00:00+00:00",
    "mod": "2026-10-30T00:00:00+00:00",
    "fp": "a3f14ae657f4c35d",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -45451,7 +45591,7 @@
    "pub": "2026-10-22T09:00:00+00:00",
    "mod": "2026-11-07T09:00:00+00:00",
    "fp": "8f1fa9a36b655739",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -45526,12 +45666,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-23T18:10:26+00:00",
+   "event": "2026-12-07T19:33:55+00:00",
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "a43f3f93febdb897",
-   "dates_checked": "2026-11-23T18:10:26+00:00",
+   "fp": "b3ef05b226b17123",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -45561,7 +45701,8 @@
    "dates_checked": "2026-11-09T16:21:28+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/pricing-no-build": {
    "site": "Hyros",
@@ -45588,7 +45729,8 @@
    "dates_checked": "2026-11-09T16:21:28+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hyros-custom": {
    "site": "Hyros",
@@ -45606,15 +45748,16 @@
     "why": "Showcases custom-built tracking solution with real case studies and pricing to close high-value deals."
    },
    "baseline": false,
-   "kind": "new",
-   "event": "2026-11-09T16:21:28+00:00",
+   "kind": "updated",
+   "event": "2026-12-07T19:33:55+00:00",
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "c5dd3589a9a6a4d1",
-   "dates_checked": "2026-11-09T16:21:28+00:00",
+   "fp": "62d960d456291fdc",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "voluum.com/case-studies/brilling-media": {
    "site": "Voluum",
@@ -45975,7 +46118,8 @@
    "dates_checked": "2026-11-16T15:48:30+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/agency-pre-new": {
    "site": "Hyros",
@@ -46003,7 +46147,8 @@
    "bulk_pub": false,
    "bulk_mod": false,
    "missing_since": "2026-11-30T19:14:23+00:00",
-   "fp_verified": true
+   "fp_verified": true,
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hyros-custom-vibe": {
    "site": "Hyros",
@@ -46056,7 +46201,8 @@
    "dates_checked": "2026-11-16T15:48:30+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hyros-custom-demo": {
    "site": "Hyros",
@@ -46110,7 +46256,8 @@
    "bulk_pub": false,
    "bulk_mod": false,
    "missing_since": "2026-11-30T19:14:23+00:00",
-   "fp_verified": true
+   "fp_verified": true,
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "hyros.com/hyros-custom-vibe-demo": {
    "site": "Hyros",
@@ -46241,7 +46388,8 @@
    "dates_checked": "2026-11-16T15:48:30+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "northbeam.io/blog/incrementality-testing-what-makes-one-test-better-than-another": {
    "site": "Northbeam",
@@ -46312,7 +46460,7 @@
    "pub": null,
    "mod": null,
    "fp": "954b4379699a17a4",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46331,7 +46479,7 @@
    "pub": null,
    "mod": null,
    "fp": "a481095db4e14e05",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46350,7 +46498,7 @@
    "pub": null,
    "mod": null,
    "fp": "dcab41c20d8e18a1",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46369,7 +46517,7 @@
    "pub": null,
    "mod": null,
    "fp": "8acf6996a6a24b57",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46388,7 +46536,7 @@
    "pub": null,
    "mod": null,
    "fp": "1b458a80faec4f8e",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46407,7 +46555,7 @@
    "pub": null,
    "mod": null,
    "fp": "f9d01601b4bc612f",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46425,8 +46573,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "38b35a4acc56d441",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "fp": "50a839ffceef6faf",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46445,7 +46593,7 @@
    "pub": null,
    "mod": null,
    "fp": "b02be6d69feb5285",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46467,7 +46615,8 @@
    "dates_checked": "2026-11-23T18:10:26+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "missing_since": "2026-11-30T19:14:23+00:00"
+   "missing_since": "2026-11-30T19:14:23+00:00",
+   "removed": "2026-12-07T19:33:55+00:00"
   },
   "anytrack.io/developers": {
    "site": "AnyTrack",
@@ -46484,7 +46633,7 @@
    "pub": null,
    "mod": null,
    "fp": "fcd51ed6526b3099",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46503,7 +46652,7 @@
    "pub": null,
    "mod": null,
    "fp": "1742064d67d0d047",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46512,7 +46661,7 @@
    "url": "https://www.redtrack.io/blog/black-friday-2026-deals/",
    "title": "Black Friday 2026: Special Partner Deals for RedTrack Users",
    "date": "2026-11-30T16:05:23+00:00",
-   "lastmod": "2026-11-30T16:05:23+00:00",
+   "lastmod": "2026-12-01T11:46:34+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46520,9 +46669,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": "2026-11-25T20:01:21+00:00",
-   "mod": "2026-11-30T16:05:23+00:00",
-   "fp": "6a45ebd3593cb8ad",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-12-01T11:46:34+00:00",
+   "fp": "97bffac09760174f",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46632,7 +46781,7 @@
    "pub": null,
    "mod": null,
    "fp": "ecf43c8c30c48708",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46651,7 +46800,7 @@
    "pub": null,
    "mod": null,
    "fp": "23afc9910bb0afbb",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46670,7 +46819,7 @@
    "pub": null,
    "mod": null,
    "fp": "3ba138e119c6a89d",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46689,7 +46838,7 @@
    "pub": null,
    "mod": null,
    "fp": "5d4953be6f1b95c1",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46708,7 +46857,7 @@
    "pub": null,
    "mod": null,
    "fp": "14d8674a6c1eb7aa",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46727,7 +46876,7 @@
    "pub": null,
    "mod": null,
    "fp": "ef1130fdd5b8f84b",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -46736,7 +46885,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-cometly",
    "title": "Northbeam vs Cometly | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46744,9 +46893,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "d7185fefcff0b341",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "453bdf96b5fc970b",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46755,7 +46904,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-fospha",
    "title": "Northbeam vs Fospha | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46763,9 +46912,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "9a14944ec94127d9",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "ff0aa210ab9bc736",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46774,7 +46923,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-google-analytics-4",
    "title": "Northbeam vs Google Analytics 4 | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46782,9 +46931,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "264ba1cb04eec79e",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "6121815ef2b796a9",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46793,7 +46942,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-haus",
    "title": "Northbeam vs Haus | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46801,9 +46950,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "13a97805c4d91d8f",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "523855cf1c105312",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46812,7 +46961,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-hyros",
    "title": "Northbeam vs Hyros | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46820,9 +46969,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "161d5dd3ed2fa02b",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "6e138378350955d1",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46831,7 +46980,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-lifesight",
    "title": "Northbeam vs Lifesight | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46839,9 +46988,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "bf5cf55e15105ee3",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "387da8bce5e580b0",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46850,7 +46999,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-measured",
    "title": "Northbeam vs Measured | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46858,9 +47007,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "bd34e28f550b49dd",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "8f5eff2f05979de6",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46869,7 +47018,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-polar-analytics",
    "title": "Northbeam vs Polar Analytics | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46877,9 +47026,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "5764f873251d6c64",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "3878194b5b54517e",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46888,7 +47037,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-prescient-ai",
    "title": "Northbeam vs Prescient AI | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46896,9 +47045,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "f6560a9ce52f56b0",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "8763f6333fbdaaaa",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46907,7 +47056,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-recast",
    "title": "Northbeam vs Recast | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46915,9 +47064,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "c46f8f8621c2d1a0",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "84cef62a97853b79",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46926,7 +47075,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-rockerbox",
    "title": "Northbeam vs Rockerbox | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46934,9 +47083,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "a0a392be0152da12",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "c4ca848e559340c0",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46945,7 +47094,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-triple-whale",
    "title": "Northbeam vs Triple Whale | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46953,9 +47102,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "be37aff4c4af97e6",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "e4d8aefd7186c52d",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46964,7 +47113,7 @@
    "url": "https://www.northbeam.io/compare/northbeam-vs-wicked-reports",
    "title": "Northbeam vs Wicked Reports | Northbeam",
    "date": "2026-11-30T05:09:50+00:00",
-   "lastmod": "2026-11-30T05:09:50+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
    "first_seen": "2026-11-30T19:14:23+00:00",
    "cls": null,
    "baseline": false,
@@ -46972,9 +47121,9 @@
    "event": "2026-11-30T19:14:23+00:00",
    "prog": null,
    "pub": null,
-   "mod": "2026-11-30T05:09:07+00:00",
-   "fp": "659f946474cead7b",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "mod": "2026-11-30T19:17:37+00:00",
+   "fp": "385dd43a9cee516b",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -46993,7 +47142,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "484643e31cea449a",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47012,7 +47161,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "ee7615b76bdb7ff3",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47031,7 +47180,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "4a457ad8abae21da",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47050,7 +47199,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "c378b2bf5c1198d0",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47069,7 +47218,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "147114b1f095b945",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47088,7 +47237,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "1dfa1121a962f7da",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47107,7 +47256,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "faec1285ba248210",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47126,7 +47275,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "b1a83a31c99230d4",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47145,7 +47294,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "e93d32867a53005d",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47164,7 +47313,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "614dc2d02d583499",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47183,7 +47332,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "851c86d1cd34db96",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47202,7 +47351,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "49db4e6442c911ad",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47221,7 +47370,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "e9b6ca29a906afba",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47240,7 +47389,7 @@
    "pub": "2026-11-30T05:09:50+00:00",
    "mod": "2026-11-30T05:09:08+00:00",
    "fp": "3b5446cbe2abc2d4",
-   "dates_checked": "2026-11-30T19:14:23+00:00",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
    "bulk_pub": false,
    "bulk_mod": true
   },
@@ -47300,6 +47449,120 @@
    "dates_checked": "2026-11-30T19:14:23+00:00",
    "bulk_pub": false,
    "bulk_mod": true
+  },
+  "northbeam.io/customer-stories-2": {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/customer-stories-2",
+   "title": "Apex customer stories | Northbeam",
+   "date": "2026-11-30T21:21:48+00:00",
+   "lastmod": "2026-11-30T21:21:48+00:00",
+   "first_seen": "2026-12-07T19:33:55+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:33:55+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "3a4ee13c8c5b252e",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "northbeam.io/cs2-kachava-apex": {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/cs2-kachava-apex",
+   "title": "Ka'Chava lifted new-customer ROAS 43% with Northbeam Apex",
+   "date": "2026-11-30T21:26:42+00:00",
+   "lastmod": "2026-11-30T21:26:42+00:00",
+   "first_seen": "2026-12-07T19:33:55+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:33:55+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "3fb5d410968de53b",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "northbeam.io/cs2-kitsch-apex": {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/cs2-kitsch-apex",
+   "title": "Kitsch acquired more new customers for less with Northbeam Apex",
+   "date": "2026-11-30T21:26:42+00:00",
+   "lastmod": "2026-11-30T21:26:42+00:00",
+   "first_seen": "2026-12-07T19:33:55+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:33:55+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "c5e4e202fff2bda8",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "northbeam.io/cs2-the-oodie-apex": {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/cs2-the-oodie-apex",
+   "title": "The Oodie grew new customers more efficiently with Northbeam Apex",
+   "date": "2026-11-30T21:26:42+00:00",
+   "lastmod": "2026-11-30T21:26:42+00:00",
+   "first_seen": "2026-12-07T19:33:55+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-07T19:33:55+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "45f304458f716aa3",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "northbeam.io/case-study/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex": {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/case-study/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex",
+   "title": "Kitsch acquired more new customers for less with Northbeam Apex",
+   "date": "2026-11-30T20:48:33+00:00",
+   "lastmod": "2026-11-30T20:48:33+00:00",
+   "first_seen": "2026-12-07T19:33:55+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "unknown",
+   "event": "2026-09-02T00:00:00+00:00",
+   "prog": null,
+   "pub": "2026-09-02T00:00:00+00:00",
+   "mod": null,
+   "fp": "cdcc95fc5beb3164",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "northbeam.io/customer-stories/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex": {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/customer-stories/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex",
+   "title": "Kitsch acquired more new customers for less with Northbeam Apex",
+   "date": "2026-11-30T21:25:30+00:00",
+   "lastmod": "2026-11-30T21:25:30+00:00",
+   "first_seen": "2026-12-07T19:33:55+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "unknown",
+   "event": "2026-09-01T00:00:00+00:00",
+   "prog": null,
+   "pub": "2026-09-01T00:00:00+00:00",
+   "mod": "2026-11-30T21:12:25+00:00",
+   "fp": "58d8f422fdbe6fdd",
+   "dates_checked": "2026-12-07T19:33:55+00:00",
+   "bulk_pub": false,
+   "bulk_mod": true
   }
  },
  "sites": {
@@ -47325,7 +47588,7 @@
   },
   "Northbeam": {
    "initialized": true,
-   "count": 226
+   "count": 232
   }
  },
  "repo": "nico497/Anytrack",

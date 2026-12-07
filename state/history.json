@@ -335,6 +335,54 @@
      "pages": 252
     }
    }
+  },
+  {
+   "week": "2026-W50",
+   "date": "2026-12-07T19:33:55+00:00",
+   "sites": {
+    "AnyTrack": {
+     "new": 0,
+     "updated": 2,
+     "removed": 0,
+     "pages": 1044
+    },
+    "Hyros": {
+     "new": 0,
+     "updated": 1,
+     "removed": 70,
+     "pages": 85
+    },
+    "RedTrack": {
+     "new": 0,
+     "updated": 26,
+     "removed": 0,
+     "pages": 362
+    },
+    "Voluum": {
+     "new": 0,
+     "updated": 1,
+     "removed": 0,
+     "pages": 321
+    },
+    "ClickMagick": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Triple Whale": {
+     "new": 0,
+     "updated": 2,
+     "removed": 0,
+     "pages": 870
+    },
+    "Northbeam": {
+     "new": 4,
+     "updated": 2,
+     "removed": 26,
+     "pages": 232
+    }
+   }
   }
  ]
 }

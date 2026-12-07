@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Conversion tracking and attribution platforms for performance marketers (server-side tracking, Conversion API feeds to ad platforms)",
   "you": "AnyTrack",
-  "generated": "2026-11-30T19:19:46+00:00",
+  "generated": "2026-12-07T19:35:23+00:00",
   "state_updated": "2026-10-22T03:03:30+00:00",
   "repo": "nico497/Anytrack"
  },
@@ -88,8 +88,8 @@
   },
   {
    "name": "Northbeam",
-   "tracked": 252,
-   "considered": 252,
+   "tracked": 258,
+   "considered": 258,
    "own_pricing": "https://www.northbeam.io/pricing",
    "hubs": [
     "https://www.northbeam.io/customer-stories"
@@ -1208,6 +1208,20 @@
   },
   {
    "site": "Northbeam",
+   "url": "https://www.northbeam.io/case-study/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex",
+   "path": "/case-study/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/customer-stories-2",
+   "path": "/customer-stories-2",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
    "url": "https://www.northbeam.io/customer-stories/airoasis-ads-by-cory",
    "path": "/customer-stories/airoasis-ads-by-cory",
    "type": "case",
@@ -1266,6 +1280,13 @@
    "site": "Northbeam",
    "url": "https://www.northbeam.io/customer-stories/kitsch",
    "path": "/customer-stories/kitsch",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Northbeam",
+   "url": "https://www.northbeam.io/customer-stories/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex",
+   "path": "/customer-stories/kitsch-acquired-more-new-customers-for-less-with-northbeam-apex",
    "type": "case",
    "targets": []
   },
