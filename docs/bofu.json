@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Conversion tracking and attribution platforms for performance marketers (server-side tracking, Conversion API feeds to ad platforms)",
   "you": "AnyTrack",
-  "generated": "2026-12-15T01:51:06+00:00",
+  "generated": "2026-12-21T15:27:14+00:00",
   "state_updated": "2026-10-22T03:03:30+00:00",
   "repo": "nico497/Anytrack"
  },
@@ -54,8 +54,8 @@
   },
   {
    "name": "RedTrack",
-   "tracked": 362,
-   "considered": 342,
+   "tracked": 413,
+   "considered": 392,
    "own_pricing": "https://www.redtrack.io/pricing/",
    "hubs": [
     "https://www.redtrack.io/customer-stories/"
@@ -63,8 +63,8 @@
   },
   {
    "name": "Voluum",
-   "tracked": 321,
-   "considered": 298,
+   "tracked": 322,
+   "considered": 299,
    "own_pricing": "https://voluum.com/pricing/",
    "hubs": [
     "https://voluum.com/case-studies/"
@@ -115,7 +115,7 @@
  ],
  "excluded": {
   "templated pages": 322,
-  "webinars, glossary, events and category pages": 45
+  "webinars, glossary, events and category pages": 46
  },
  "pages": [
   {

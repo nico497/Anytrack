@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "Conversion tracking and attribution platforms for performance marketers (server-side tracking, Conversion API feeds to ad platforms)",
-  "updated": "2026-12-15T01:45:48+00:00",
+  "updated": "2026-12-21T15:24:32+00:00",
   "window_days": 30,
   "repo": "nico497/Anytrack",
   "first_run": false,
@@ -10,11 +10,11 @@
    "classify: Anthropic API 401: invalid x-api-key",
    "analysis: Anthropic API 401: invalid x-api-key"
   ],
-  "pending": 139,
+  "pending": 402,
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-10-22T03:03:30+00:00",
-  "tracking_days": 53
+  "tracking_days": 60
  },
  "types": [
   [
@@ -159,10 +159,10 @@
    "name": "AnyTrack",
    "site": "https://anytrack.io",
    "you": true,
-   "n": 12,
+   "n": 9,
    "site_pages": 1183,
-   "n_prev": 6,
-   "refreshed": 10,
+   "n_prev": 5,
+   "refreshed": 7,
    "mix": {
     "compare": 0,
     "howto": 6,
@@ -186,11 +186,11 @@
     "scale affiliate offers with multi-platform tracking",
     "client-side vs server-side tracking"
    ],
-   "unclassified": 239,
+   "unclassified": 236,
    "removed": 0,
    "removed_titles": [],
    "new": 2,
-   "updated": 10,
+   "updated": 7,
    "bulk": [],
    "programmatic": [
     {
@@ -213,9 +213,9 @@
    "name": "Hyros",
    "site": "https://hyros.com",
    "you": false,
-   "n": 11,
+   "n": 9,
    "site_pages": 85,
-   "n_prev": 1,
+   "n_prev": 3,
    "refreshed": 1,
    "mix": {
     "compare": 0,
@@ -225,21 +225,19 @@
     "case": 0,
     "opinion": 0,
     "news": 0,
-    "landing": 3
+    "landing": 1
    },
    "stages": {
     "learning": 0,
     "comparing": 0,
-    "buying": 3,
+    "buying": 1,
     "customers": 0
    },
    "topics": [
-    "custom attribution tracking software",
-    "custom ai-powered attribution tracking",
-    "ai-powered custom attribution tracking"
+    "custom attribution tracking software"
    ],
    "unclassified": 8,
-   "removed": 71,
+   "removed": 70,
    "removed_titles": [
     "Old home",
     "Home",
@@ -257,7 +255,7 @@
     "Saas mac",
     "Ecommerce x"
    ],
-   "new": 10,
+   "new": 8,
    "updated": 1,
    "bulk": [],
    "programmatic": [],
@@ -275,47 +273,47 @@
    "name": "RedTrack",
    "site": "https://www.redtrack.io",
    "you": false,
-   "n": 65,
-   "site_pages": 362,
-   "n_prev": 50,
-   "refreshed": 66,
+   "n": 130,
+   "site_pages": 413,
+   "n_prev": 49,
+   "refreshed": 80,
    "mix": {
     "compare": 5,
-    "howto": 26,
+    "howto": 31,
     "list": 6,
     "research": 0,
     "case": 4,
     "opinion": 1,
-    "news": 0,
-    "landing": 22
+    "news": 1,
+    "landing": 17
    },
    "stages": {
-    "learning": 30,
-    "comparing": 13,
-    "buying": 21,
-    "customers": 0
+    "learning": 31,
+    "comparing": 12,
+    "buying": 20,
+    "customers": 2
    },
    "topics": [
-    "ad-level roi tracking and cost revenue sync",
+    "cookieless ad tracking and automation",
     "webinars on ad tracking and affiliate marketing",
     "api and mcp for cookieless tracking",
     "team workspaces and role management",
     "cookieless server-side ad tracking"
    ],
-   "unclassified": 1,
+   "unclassified": 65,
    "removed": 0,
    "removed_titles": [],
-   "new": 2,
-   "updated": 63,
+   "new": 52,
+   "updated": 78,
    "bulk": [],
    "programmatic": [],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.redtrack.io/sitemap.xml",
-   "pages": 362,
+   "pages": 400,
    "undated": 0,
-   "new_urls": 0,
+   "new_urls": 51,
    "play": "Mostly refreshed landing pages for cookieless tracking, plus case studies. A 45-page launch on 2026-10-29.",
    "aimed": "Media buyers and affiliates"
   },
@@ -323,10 +321,10 @@
    "name": "Voluum",
    "site": "https://voluum.com",
    "you": false,
-   "n": 8,
-   "site_pages": 321,
-   "n_prev": 4,
-   "refreshed": 8,
+   "n": 11,
+   "site_pages": 322,
+   "n_prev": 2,
+   "refreshed": 10,
    "mix": {
     "compare": 0,
     "howto": 0,
@@ -335,12 +333,12 @@
     "case": 4,
     "opinion": 0,
     "news": 2,
-    "landing": 1
+    "landing": 3
    },
    "stages": {
     "learning": 1,
     "comparing": 0,
-    "buying": 4,
+    "buying": 6,
     "customers": 2
    },
    "topics": [
@@ -348,22 +346,22 @@
     "webinars for performance marketing",
     "conversion tracking affiliate marketing case studies",
     "multi-geo campaign tracking at scale",
-    "google enhanced conversions rollerads integration"
+    "ad tracker discount for ciirkel"
    ],
-   "unclassified": 4,
+   "unclassified": 21,
    "removed": 0,
    "removed_titles": [],
-   "new": 0,
-   "updated": 8,
+   "new": 1,
+   "updated": 10,
    "bulk": [],
    "programmatic": [],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://voluum.com/sitemap_index.xml",
-   "pages": 321,
+   "pages": 322,
    "undated": 0,
-   "new_urls": 0,
+   "new_urls": 1,
    "play": "Affiliate case studies, webinars and a changelog. Only 2 new pages.",
    "aimed": "Media buyers and current customers"
   },
@@ -410,30 +408,30 @@
    "name": "Triple Whale",
    "site": "https://www.triplewhale.com",
    "you": false,
-   "n": 28,
+   "n": 36,
    "site_pages": 1052,
-   "n_prev": 1,
-   "refreshed": 28,
+   "n_prev": 0,
+   "refreshed": 36,
    "mix": {
-    "compare": 1,
-    "howto": 9,
+    "compare": 2,
+    "howto": 13,
     "list": 3,
-    "research": 5,
-    "case": 1,
-    "opinion": 2,
+    "research": 7,
+    "case": 2,
+    "opinion": 1,
     "news": 7,
-    "landing": 0
+    "landing": 1
    },
    "stages": {
-    "learning": 15,
+    "learning": 21,
     "comparing": 5,
     "buying": 3,
-    "customers": 5
+    "customers": 7
    },
    "topics": [
     "ecommerce marketing resources and benchmarks",
     "product updates and new features",
-    "multi-channel attribution incrementality testing",
+    "bfcm workshop certification training",
     "agentic ai versus traditional automation",
     "ai use cases in ecommerce"
    ],
@@ -452,7 +450,7 @@
     "6 advanced strategies to increase lifetime value (LTV) and retention"
    ],
    "new": 0,
-   "updated": 28,
+   "updated": 36,
    "bulk": [],
    "programmatic": [
     {
@@ -475,10 +473,10 @@
    "name": "Northbeam",
    "site": "https://northbeam.io",
    "you": false,
-   "n": 57,
-   "site_pages": 232,
-   "n_prev": 3,
-   "refreshed": 13,
+   "n": 58,
+   "site_pages": 231,
+   "n_prev": 4,
+   "refreshed": 15,
    "mix": {
     "compare": 0,
     "howto": 4,
@@ -503,7 +501,7 @@
     "conversion tracking for e-commerce growth"
    ],
    "unclassified": 170,
-   "removed": 26,
+   "removed": 27,
    "removed_titles": [
     "The northbeam q4 white paper",
     "The 2024 marketing preview",
@@ -521,8 +519,8 @@
     "Webinar template opt 1",
     "Webinar template opt 2"
    ],
-   "new": 45,
-   "updated": 12,
+   "new": 44,
+   "updated": 14,
    "bulk": [
     {
      "type": "edit",
@@ -548,6 +546,160 @@
   }
  ],
  "pages": [
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/redtrack-in-2024-ad-tracking-automation-solution-to-scale-with/",
+   "title": "RedTrack in 2024: Ad tracking & Automation Solution to Scale with.",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:15+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "RedTrack 2024 product roadmap announcement",
+   "search": "RedTrack ad tracking automation 2024",
+   "why": "Reassures existing customers about pricing stability and upcoming automation features."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/affiliate-program-management-with-use-of-partnership-portal-redtrack-case-study/",
+   "title": "Case study: How does Mirelia Networks manage its affiliate program with use of RedTrack?",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:13+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "case",
+   "stage": "customers",
+   "topic": "Affiliate program management tracking",
+   "search": "affiliate program management partnership portal",
+   "why": "Demonstrates affiliate management capabilities to prospective clients in similar verticals."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/essential-advertising-kpis/",
+   "title": "Most Essential Advertising KPIs To Track in 2025",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:21+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Advertising KPIs tracking",
+   "search": "advertising KPIs to track 2025",
+   "why": "Educates early-stage marketers on metrics; builds authority before pitching RedTrack's tracking solution."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/how-to-increase-roas/",
+   "title": "How to Increase ROAS: 12 Proven Strategies For 2025",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:22+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "how to increase ROAS strategies",
+   "search": "how to increase ROAS",
+   "why": "Educates performance marketers on ROAS optimization, establishing RedTrack expertise."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/what-is-ad-tracking/",
+   "title": "What Is Ad Tracking?! And How to Do It?",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:15+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Ad tracking fundamentals and implementation",
+   "search": "what is ad tracking how to track ads",
+   "why": "Establishes RedTrack as educational authority for marketers new to tracking."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/best-advertising-platforms/",
+   "title": "15 Best Advertising Platforms in 2025",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:18+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "list",
+   "stage": "learning",
+   "topic": "Best advertising platforms 2025",
+   "search": "best advertising platforms",
+   "why": "Attracts marketers researching ad platforms; positions RedTrack as industry expert."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/scaling-facebook-ads-over-1-m-with-redtrack/",
+   "title": "How Venture Beyond scaled Facebook ad spend over 4M with RedTrack: Agency Case Study",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:14+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "case",
+   "stage": "buying",
+   "topic": "Agency case study Facebook ads scaling",
+   "search": "how to scale Facebook ads for agencies",
+   "why": "Shows real results from agencies using RedTrack to manage scaled ad spend and overcome iOS 14 tracking issues."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/use-case-how-do-i-know-which-ads-are-actually-making-me-money/",
+   "title": "How Do I Know Which Ads Are Actually Making Me Money?",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:35+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "buying",
+   "topic": "Ad profitability tracking and measurement",
+   "search": "how to know which ads are profitable",
+   "why": "Educates buyers on RedTrack's unique value solving a critical pain point in ad profitability measurement."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/use-case-whats-working-across-google-ads-meta-ads-and-seo/",
+   "title": "How Do You Know What's Actually Working Across Google Ads, Meta Ads, and SEO?",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:34+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Cross-channel ad performance tracking",
+   "search": "how to track conversions across Google Meta ads",
+   "why": "Educates marketers on why native ad platform data is insufficient, positioning RedTrack as the solution."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/use-case-how-to-send-better-conversion-data-to-facebook-and-tiktok/",
+   "title": "How to Send Better Conversion Data to Facebook & TikTok",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:34+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "buying",
+   "topic": "Server-side tracking Conversion API",
+   "search": "send conversion data Facebook TikTok",
+   "why": "Educates buyers on conversion data problems and positions RedTrack's solution as the fix."
+  },
+  {
+   "site": "RedTrack",
+   "url": "https://www.redtrack.io/blog/use-case-conversions-dropped-is-it-tracking-or-campaigns/",
+   "title": "Conversions dropped: Is the problem tracking or campaigns? SOLVED",
+   "date": "2026-12-21T15:24:32+00:00",
+   "kind": "updated",
+   "published": "2026-10-29T14:37:29+00:00",
+   "first_seen": "2026-10-22T03:03:30+00:00",
+   "type": "howto",
+   "stage": "comparing",
+   "topic": "Diagnose conversion drops tracking vs campaigns",
+   "search": "why did my conversions drop tracking problem",
+   "why": "Shows RedTrack as diagnostic tool for media buyers troubleshooting conversion drops."
+  },
   {
    "site": "RedTrack",
    "url": "https://www.redtrack.io/blog/the-california-privacy-rights-act-cpra-how-to-prepare-your-business/",
@@ -631,34 +783,6 @@
    "topic": "best advertising management software",
    "search": "best advertising management software",
    "why": "Positions RedTrack as top choice against 11 direct competitors in the space."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/what-is-ad-tracking/",
-   "title": "What Is Ad Tracking?! And How to Do It?",
-   "date": "2026-12-15T01:45:48+00:00",
-   "kind": "updated",
-   "published": "2026-10-29T14:37:15+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Ad tracking fundamentals and implementation",
-   "search": "what is ad tracking how to track ads",
-   "why": "Establishes RedTrack as educational authority for marketers new to tracking."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/scaling-facebook-ads-over-1-m-with-redtrack/",
-   "title": "How Venture Beyond scaled Facebook ad spend over 4M with RedTrack: Agency Case Study",
-   "date": "2026-12-15T01:45:48+00:00",
-   "kind": "updated",
-   "published": "2026-10-29T14:37:14+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Agency case study Facebook ads scaling",
-   "search": "how to scale Facebook ads for agencies",
-   "why": "Shows real results from agencies using RedTrack to manage scaled ad spend and overcome iOS 14 tracking issues."
   },
   {
    "site": "RedTrack",
@@ -1012,20 +1136,6 @@
   },
   {
    "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/best-advertising-platforms/",
-   "title": "15 Best Advertising Platforms in 2025",
-   "date": "2026-12-07T19:33:55+00:00",
-   "kind": "updated",
-   "published": "2026-10-29T14:37:18+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Best advertising platforms 2025",
-   "search": "best advertising platforms",
-   "why": "Attracts marketers researching ad platforms; positions RedTrack as industry expert."
-  },
-  {
-   "site": "RedTrack",
    "url": "https://www.redtrack.io/blog/how-to-filter-out-low-quality-conversions/",
    "title": "How to Filter Out Low-Quality Conversions for Better Meta Targeting",
    "date": "2026-12-07T19:33:55+00:00",
@@ -1123,34 +1233,6 @@
    "why": "Showcases custom-built tracking solution with real case studies and pricing to close high-value deals."
   },
   {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/industry-insights/",
-   "title": "RedTrack | Cookieless ad tracking solution for media-buyers",
-   "date": "2026-11-30T19:14:23+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Webinars on ad tracking and affiliate marketing",
-   "search": "affiliate marketing webinars conversion tracking",
-   "why": "Establishes thought leadership through expert-led webinars on performance marketing trends and tactics."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/how-to-increase-roas/",
-   "title": "How to Increase ROAS: 12 Proven Strategies For 2025",
-   "date": "2026-11-30T19:14:23+00:00",
-   "kind": "updated",
-   "published": "2026-10-29T14:37:22+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "how to increase ROAS strategies",
-   "search": "how to increase ROAS",
-   "why": "Educates performance marketers on ROAS optimization, establishing RedTrack expertise."
-  },
-  {
    "site": "AnyTrack",
    "url": "https://anytrack.io/blog/send-gohighlevel-pipeline-stages-to-meta-and-google-ads",
    "title": "How to Send GoHighLevel Pipeline Stages to Meta and Google Ads as Conversions",
@@ -1221,20 +1303,6 @@
    "why": "Educates early-stage marketers on incrementality concept before they're ready to buy solutions."
   },
   {
-   "site": "Voluum",
-   "url": "https://voluum.com/case-studies/",
-   "title": "Affiliate Marketing Case Studies - Examples made by Voluum",
-   "date": "2026-11-23T18:10:26+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Conversion tracking affiliate marketing case studies",
-   "search": "conversion tracking platform case studies",
-   "why": "Demonstrates platform impact and credibility to prospects evaluating Voluum for performance marketing."
-  },
-  {
    "site": "AnyTrack",
    "url": "https://anytrack.io/blog/meta-ads-fewer-purchases-than-shopify",
    "title": "Meta Ads Reports Fewer Purchases Than Shopify? How to Fix the Gap",
@@ -1261,20 +1329,6 @@
    "topic": "Scale affiliate offers with multi-platform tracking",
    "search": "scale affiliate offers ChatGPT Ads Google Ads",
    "why": "Shows buyers exactly how to implement server-side tracking for affiliate campaigns across ad platforms."
-  },
-  {
-   "site": "AnyTrack",
-   "url": "https://anytrack.io/blog/client-side-vs-server-side-tracking",
-   "title": "Client-Side vs Server-Side Tracking: What's the Difference?",
-   "date": "2026-11-23T18:10:26+00:00",
-   "kind": "updated",
-   "published": "2026-10-22T09:00:00+00:00",
-   "first_seen": "2026-11-09T16:21:28+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Client-side vs server-side tracking",
-   "search": "client-side vs server-side tracking",
-   "why": "Educates marketers on tracking fundamentals before they decide on solutions."
   },
   {
    "site": "Hyros",
@@ -1320,20 +1374,6 @@
   },
   {
    "site": "Triple Whale",
-   "url": "https://www.triplewhale.com/marketing-manager",
-   "title": "Marketing Manager",
-   "date": "2026-11-09T16:21:28+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Marketing manager analytics platform",
-   "search": "marketing analytics platform for ecommerce",
-   "why": "Targets marketing managers evaluating platforms for performance tracking and decision-making."
-  },
-  {
-   "site": "Triple Whale",
    "url": "https://www.triplewhale.com/blog/ai-model-by-use-case",
    "title": "How to Choose an AI Model: An Expert Breakdown by Use Case",
    "date": "2026-11-09T16:21:28+00:00",
@@ -1376,104 +1416,6 @@
   },
   {
    "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/use-case-how-do-i-know-which-ads-are-actually-making-me-money/",
-   "title": "How Do I Know Which Ads Are Actually Making Me Money?",
-   "date": "2026-10-29T14:37:35+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:35+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Ad profitability tracking and measurement",
-   "search": "how to know which ads are profitable",
-   "why": "Educates buyers on RedTrack's unique value solving a critical pain point in ad profitability measurement."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/use-case-whats-working-across-google-ads-meta-ads-and-seo/",
-   "title": "How Do You Know What's Actually Working Across Google Ads, Meta Ads, and SEO?",
-   "date": "2026-10-29T14:37:34+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:34+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Cross-channel ad performance tracking",
-   "search": "how to track conversions across Google Meta ads",
-   "why": "Educates marketers on why native ad platform data is insufficient, positioning RedTrack as the solution."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/use-case-how-to-send-better-conversion-data-to-facebook-and-tiktok/",
-   "title": "How to Send Better Conversion Data to Facebook & TikTok",
-   "date": "2026-10-29T14:37:34+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:34+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Server-side tracking Conversion API",
-   "search": "send conversion data Facebook TikTok",
-   "why": "Educates buyers on conversion data problems and positions RedTrack's solution as the fix."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/use-case-conversions-dropped-is-it-tracking-or-campaigns/",
-   "title": "Conversions dropped: Is the problem tracking or campaigns? SOLVED",
-   "date": "2026-10-29T14:37:29+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:29+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Diagnose conversion drops tracking vs campaigns",
-   "search": "why did my conversions drop tracking problem",
-   "why": "Shows RedTrack as diagnostic tool for media buyers troubleshooting conversion drops."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/essential-advertising-kpis/",
-   "title": "Most Essential Advertising KPIs To Track in 2025",
-   "date": "2026-10-29T14:37:21+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:21+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Advertising KPIs tracking",
-   "search": "advertising KPIs to track 2025",
-   "why": "Educates early-stage marketers on metrics; builds authority before pitching RedTrack's tracking solution."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/redtrack-in-2024-ad-tracking-automation-solution-to-scale-with/",
-   "title": "RedTrack in 2024: Ad tracking & Automation Solution to Scale with.",
-   "date": "2026-10-29T14:37:15+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:15+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "RedTrack 2024 product roadmap announcement",
-   "search": "RedTrack ad tracking automation 2024",
-   "why": "Reassures existing customers about pricing stability and upcoming automation features."
-  },
-  {
-   "site": "RedTrack",
-   "url": "https://www.redtrack.io/blog/affiliate-program-management-with-use-of-partnership-portal-redtrack-case-study/",
-   "title": "Case study: How does Mirelia Networks manage its affiliate program with use of RedTrack?",
-   "date": "2026-10-29T14:37:13+00:00",
-   "kind": "bulk",
-   "published": "2026-10-29T14:37:13+00:00",
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "case",
-   "stage": "customers",
-   "topic": "Affiliate program management tracking",
-   "search": "affiliate program management partnership portal",
-   "why": "Demonstrates affiliate management capabilities to prospective clients in similar verticals."
-  },
-  {
-   "site": "RedTrack",
    "url": "https://www.redtrack.io/events/aleph-microsoft-ads-webinar/",
    "title": "RedTrack | Cookieless ad tracking solution for media-buyers",
    "date": "2026-10-23T00:00:00+00:00",
@@ -1499,34 +1441,6 @@
    "topic": "Meta Opportunity Score tracking",
    "search": "Meta Opportunity Score explained",
    "why": "Establishes thought leadership by partnering with Meta on conversion tracking optimization education."
-  },
-  {
-   "site": "Voluum",
-   "url": "https://voluum.com/case-studies/tamhold-media/",
-   "title": "Tamhold Media - Case Study",
-   "date": "2026-10-19T09:20:08+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-22T03:03:30+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Performance marketing FTD growth",
-   "search": "how to increase FTDs conversion tracking",
-   "why": "Shows how tracking solves fragmented data and drives measurable ROI for buyers evaluating platforms."
-  },
-  {
-   "site": "Triple Whale",
-   "url": "https://www.triplewhale.com/blog/triple-whale-vs-haus",
-   "title": "Triple Whale vs Haus: Best marketing measurement software in 2026",
-   "date": "2026-10-16T14:57:38+00:00",
-   "kind": "unknown",
-   "published": "2026-10-16T14:57:38+00:00",
-   "first_seen": "2026-11-09T16:21:28+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Marketing measurement software comparison",
-   "search": "Triple Whale vs Haus marketing measurement",
-   "why": "Catches buyers actively comparing Triple Whale with a direct competitor in measurement software."
   }
  ],
  "history": [
@@ -1959,6 +1873,54 @@
      "updated": 0,
      "removed": 0,
      "pages": 232
+    }
+   }
+  },
+  {
+   "week": "2026-W52",
+   "date": "2026-12-21T15:24:32+00:00",
+   "sites": {
+    "AnyTrack": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 1044
+    },
+    "Hyros": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 85
+    },
+    "RedTrack": {
+     "new": 51,
+     "updated": 41,
+     "removed": 0,
+     "pages": 413
+    },
+    "Voluum": {
+     "new": 1,
+     "updated": 8,
+     "removed": 0,
+     "pages": 322
+    },
+    "ClickMagick": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Triple Whale": {
+     "new": 0,
+     "updated": 34,
+     "removed": 0,
+     "pages": 870
+    },
+    "Northbeam": {
+     "new": 0,
+     "updated": 2,
+     "removed": 1,
+     "pages": 231
     }
    }
   }
